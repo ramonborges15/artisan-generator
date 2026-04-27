@@ -2,3 +2,4 @@ docs/database/*.dbml
 docs/database/*.dbdiagram
 docs/openapi/openapi.yaml
 docs/kick-off.md
+docs/tasks
